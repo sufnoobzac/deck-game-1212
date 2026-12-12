@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lanternwell</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23140e18'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%23ffb15a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stage">
+    <header id="topbar">
+      <h1 id="title">Lanternwell</h1>
+      <p id="place"></p>
+      <p id="energy">Energy</p>
+      <p id="hp"></p>
+      <p id="block"></p>
+      <p id="heat">Heat</p>
+      <p id="incoming"></p>
+    </header>
+    <div id="room-map">
+      <p id="map-label">Map</p>
+      <div id="band"></div>
+    </div>
+    <div id="deck">
+      <div id="deck-backs"></div>
+      <p class="pile-count" id="deck-count"></p>
+      <p class="pile-label">Deck</p>
+      <p class="pile-sub" id="deck-size"></p>
+    </div>
+    <div id="foes">
+      <div id="foe-row"></div>
+      <div id="lane"></div>
+    </div>
+    <div id="discard">
+      <div id="discard-backs"></div>
+      <p class="pile-count" id="discard-count"></p>
+      <p class="pile-label">Discard</p>
+    </div>
+    <div id="hand-row">
+      <p id="hand-label">Hand</p>
+      <div id="hand"></div>
+      <button id="end-turn" type="button" data-act="end">End turn</button>
+    </div>
+    <div id="overlay">
+      <section id="map-screen" hidden>
+        <h2 id="map-title">Map</h2>
+        <p id="map-lead">Choose the next room.</p>
+        <div id="well"></div>
+      </section>
+      <section id="end-screen" hidden>
+        <h2 id="run-end">Run ended</h2>
+        <p id="end-line"></p>
+        <div id="end-body">
+          <div id="end-map"></div>
+          <div id="end-deck"></div>
+        </div>
+        <button id="restart" type="button" data-act="restart">Descend again</button>
+      </section>
+      <section id="reward-screen" hidden>
+        <h2 id="reward-title">Add a card</h2>
+        <div id="reward-cards"></div>
+        <button type="button" data-act="skip">Leave them</button>
+      </section>
+      <section id="rest-screen" hidden>
+        <h2 id="rest-title">Ember Rest</h2>
+        <p id="rest-line"></p>
+        <button type="button" data-act="mend">Mend 16</button>
+        <button type="button" data-act="onward">Onward</button>
+      </section>
+      <section id="cache-screen" hidden>
+        <h2 id="cache-title">Shard Cache</h2>
+        <p id="cache-line">Take a card.</p>
+        <div id="cache-cards"></div>
+        <button type="button" data-act="skip">Leave them</button>
+      </section>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
